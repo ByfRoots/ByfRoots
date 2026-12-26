@@ -33,9 +33,4 @@ Desenvolvo software para resolver problemas reais: **gestão de armazéns e log�
 | **AIHub** | Gestor local de projetos e agentes de IA, com interface web embutida num único binário | Rust · Axum · PWA |
 | **DevPortfolio** | Portfólio com foco em segurança (OWASP Top 10) e conteúdo em Markdown | Python · Django 5 |
 
-> A maioria destes repositórios é privada. Se quiser saber mais sobre algum deles, fale comigo.
-
-## 📂 Código aberto
-
-- [**al_space**](https://github.com/ByfRoots/al_space) · galeria web em Django
-- [**account-hub**](https://github.com/ByfRoots/account-hub) · interface em HTML, CSS e JavaScript
+> Estes repositórios são privados. Se quiser saber mais sobre algum deles, fale comigo.
